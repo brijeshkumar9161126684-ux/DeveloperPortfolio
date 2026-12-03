@@ -1,0 +1,13 @@
+LINUX COMMANDS
+
+1. pwd - Display current directory
+2. ls -la - List files and directories
+3. whoami - Display current username
+4. uname -a - Display system information
+5. df -h - Display disk usage
+6. free -h - Display memory usage
+7. mkdir - Create a directory
+8. touch - Create a file
+9. chmod - Change file permissions
+
+Command outputs will be added after practical execution.
